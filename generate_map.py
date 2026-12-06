@@ -68,6 +68,7 @@ def generate_interactive_map():
         tiles=f'https://basemaps.cartocdn.com/rastertiles/voyager/{{z}}/{{x}}/{{y}}.png?key={CARTO_API_KEY}',
         attr='&copy; OpenStreetMap contributors &copy; CARTO',
         max_zoom=20,
+        max_native_zoom=18,  # CARTO levert tegels t/m zoom 18; daarboven 403 (grijs scherm)
         name='CARTO Voyager'
     ).add_to(m)
 
